@@ -68,6 +68,13 @@
       "thing": "--color-data-neutral",
       "value": "#a39d93",
       "source": "token"
+    },
+    {
+      "thing": "border-radius",
+      "value": "calc(var(--radius-container) + 1px)",
+      "source": "property",
+      "on": "banner-frame",
+      "when": "container:card"
     }
   ],
   "palette": "a20236dcf3e47cf0e96e30d6a8d1cf100afd1cd1e1e76c4230e144098ab8c24a",

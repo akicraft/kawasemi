@@ -1,10 +1,10 @@
 {
-	"kawasemi": "0.1.1",
+	"kawasemi": "0.1.2",
 	"astryx": "~0.7.16",
 	"themes": {
 		"a2ui-mini": {
 			"theme": "a2ui-mini",
-			"tag": "v0.1.1",
+			"tag": "v0.1.2",
 			"install": {
 				"pnpmWorkspace": {
 					"file": "pnpm-workspace.yaml",
@@ -16,7 +16,7 @@
 					"yaml": "allowBuilds:\n  \"@astryxdesign/core\": false\n  \"@astryxdesign/cli\": false\n"
 				},
 				"commands": [
-					"pnpm add github:akicraft/kawasemi#v0.1.1",
+					"pnpm add github:akicraft/kawasemi#v0.1.2",
 					"pnpm add @astryxdesign/core@~0.7.16 @astryxdesign/theme-neutral@~0.7.16 @stylexjs/stylex react react-dom",
 					"pnpm add -D @astryxdesign/cli@~0.7.16"
 				],
@@ -44,7 +44,7 @@
 		},
 		"kawasemi": {
 			"theme": "kawasemi",
-			"tag": "v0.1.1",
+			"tag": "v0.1.2",
 			"install": {
 				"pnpmWorkspace": {
 					"file": "pnpm-workspace.yaml",
@@ -56,7 +56,7 @@
 					"yaml": "allowBuilds:\n  \"@astryxdesign/core\": false\n  \"@astryxdesign/cli\": false\n"
 				},
 				"commands": [
-					"pnpm add github:akicraft/kawasemi#v0.1.1",
+					"pnpm add github:akicraft/kawasemi#v0.1.2",
 					"pnpm add @astryxdesign/core@~0.7.16 @astryxdesign/theme-neutral@~0.7.16 @stylexjs/stylex react react-dom",
 					"pnpm add -D @astryxdesign/cli@~0.7.16"
 				],
