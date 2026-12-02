@@ -68,6 +68,13 @@
       "thing": "font",
       "value": "\"Noto Sans JP Variable\", \"Noto Sans JP\", system-ui, sans-serif",
       "source": "dial"
+    },
+    {
+      "thing": "border-radius",
+      "value": "calc(var(--radius-container) + 1px)",
+      "source": "property",
+      "on": "banner-frame",
+      "when": "container:card"
     }
   ],
   "palette": "8e6ee54328b1ce3fba7b01efbb7a1fedbd05fc36e65184bf507465386ab7f56f",

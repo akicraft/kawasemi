@@ -594,6 +594,10 @@
     box-shadow: none;
   }
 
+  .astryx-banner-frame[data-container="card"] {
+    border-radius: calc(var(--radius-container) + 1px);
+  }
+
   .astryx-text[data-color="primary"] { color: var(--color-text-primary); }
 
   .astryx-heading[data-color="primary"] { color: var(--color-text-primary); }

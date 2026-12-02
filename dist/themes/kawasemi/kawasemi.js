@@ -498,6 +498,9 @@ export const kawasemiTheme = {
         "borderWidth": "1px",
         "borderColor": "var(--color-border)",
         "boxShadow": "none"
+      },
+      "container:card": {
+        "borderRadius": "calc(var(--radius-container) + 1px)"
       }
     }
   },

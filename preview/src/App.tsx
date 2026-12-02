@@ -231,6 +231,8 @@ function Status() {
 				title="残りわずか"
 				description="12/6（土）の夜は、あと2席です。"
 			/>
+			<Banner status="warning" title="残りわずか" />
+			<Banner status="warning" title="残りわずか" container="section" />
 			<HStack gap={2} vAlign="center">
 				<Badge variant="success" label="確定" />
 				<Badge variant="warning" label="保留" />
